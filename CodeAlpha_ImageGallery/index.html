@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button class="filter-btn active" onclick="filterImages('all')">All</button>
+    <button class="filter-btn" onclick="filterImages('animals')">Animals</button>
+    <button class="filter-btn" onclick="filterImages('birds')">Birds</button>
+    <button class="filter-btn" onclick="filterImages('flowers')">Flowers</button>
+    <button class="filter-btn" onclick="filterImages('nature')">Nature</button>
+  </div>
+
+  <!-- Image Gallery -->
+  <div class="gallery">
+    <img src="images/baby_deer.jpg" class="animals" onclick="openLightbox(this)">
+    <img src="images/bango.jpg" class="animals" onclick="openLightbox(this)">
+    <img src="images/deer.jpg" class="animals" onclick="openLightbox(this)">
+    <img src="images/elephant.jpg" class="animals" onclick="openLightbox(this)">
+    <img src="images/jiraffpg.jpg" class="animals" onclick="openLightbox(this)">
+    <img src="images/rakkonjpg.jpg" class="animals" onclick="openLightbox(this)">
+    <img src="images/zebra.jpg" class="animals" onclick="openLightbox(this)">
+
+    <img src="images/duck.jpg" class="birds" onclick="openLightbox(this)">
+    <img src="images/parrot.jpg" class="birds" onclick="openLightbox(this)">
+    <img src="images/penguin.jpg" class="birds" onclick="openLightbox(this)">
+
+    <img src="images/lily.jpg" class="flowers" onclick="openLightbox(this)">
+    <img src="images/lotus.jpg" class="flowers" onclick="openLightbox(this)">
+    <img src="images/merigold.jpg" class="flowers" onclick="openLightbox(this)">
+    <img src="images/rose.jpg" class="flowers" onclick="openLightbox(this)">
+    <img src="images/sunflower.jpg" class="flowers" onclick="openLightbox(this)">
+
+    <img src="images/forest.jpeg" class="nature" onclick="openLightbox(this)">
+    <img src="images/lakes.jpg" class="nature" onclick="openLightbox(this)">
+    <img src="images/mountain.jpg" class="nature" onclick="openLightbox(this)">
+    <img src="images/sunset.jpg" class="nature" onclick="openLightbox(this)">
+    <img src="images/waterfall.jpg" class="nature" onclick="openLightbox(this)">
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close-btn" onclick="closeLightbox()">&times;</span>
+    <span class="prev-btn" onclick="changeImage(-1)">&#10094;</span>
+    <img id="lightbox-img" src="">
+    <span class="next-btn" onclick="changeImage(1)">&#10095;</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
